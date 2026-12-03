@@ -1,5 +1,7 @@
 # Smol Eleventy Starter
 
+Copy of [Stephanie Eckles' Smol 11ty Starter](https://github.com/5t3ph/smol-11ty-starter), cat pic now uses The Cat API.
+
 > Extremely minimal Eleventy starter to kickstart a simple multi-page site / a nearly opinionless foundation to continue building on.
 
 ### Quick Start
